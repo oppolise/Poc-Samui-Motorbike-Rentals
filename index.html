@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAMUI RIDE | Motorcycle Rental Koh Samui</title>
+    <meta name="description" content="Premium motorcycle rentals on Koh Samui. Experience the island with our curated fleet of luxury scooters. Transparent pricing, zero hassle.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">SAMUI RIDE</a>
+            <div class="nav-links" id="nav-links">
+                <a href="#fleet" class="nav-link">Fleet</a>
+                <a href="#requirements" class="nav-link">Requirements</a>
+                <a href="#location" class="nav-link">Location</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <a href="#fleet" class="nav-cta">Explore Fleet</a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section — Minimax style with 3D frame -->
+    <section class="hero" id="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <p class="hero-eyebrow">PREMIUM RENTALS · KOH SAMUI</p>
+                <h1 class="hero-title">
+                    RIDE<br>WITHOUT<br><span class="text-emerald">BORDERS.</span>
+                </h1>
+                <p class="hero-subtitle">Experience Koh Samui on your terms. Premium motorcycles, transparent pricing, and zero hassle. Your adventure starts here.</p>
+                <div class="hero-actions">
+                    <a href="#fleet" class="btn btn-primary">View Fleet</a>
+                    <a href="#requirements" class="btn btn-secondary">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-3d-frame">
+                    <div class="hero-3d-frame-inner">
+                        <img src="images/vespa_sprint.png" alt="Vespa Sprint - Featured Scooter" class="hero-bike-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Section — Cohere style cards -->
+    <section class="fleet" id="fleet">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">OUR FLEET</p>
+                <h2 class="section-title">CURATED FOR<br><span class="text-emerald">PERFORMANCE.</span></h2>
+                <p class="section-subtitle">Every bike in our fleet is meticulously maintained and ready for your Samui adventure.</p>
+            </div>
+
+            <div class="fleet-grid">
+                <!-- Card 1: Honda Forza 350 -->
+                <div class="fleet-card" data-animate>
+                    <div class="fleet-card-image">
+                        <img src="images/honda_forza_350.png" alt="Honda Forza 350">
+                        <span class="fleet-card-badge">POPULAR</span>
+                    </div>
+                    <div class="fleet-card-body">
+                        <div class="fleet-card-header">
+                            <h3 class="fleet-card-title">Honda Forza 350</h3>
+                            <span class="fleet-card-category">Touring</span>
+                        </div>
+                        <p class="fleet-card-desc">Premium touring comfort with powerful 330cc engine. Perfect for long coastal rides and island exploration.</p>
+                        <div class="fleet-card-specs">
+                            <div class="spec">
+                                <span class="material-icons-outlined">speed</span>
+                                <span>330cc</span>
+                            </div>
+                            <div class="spec">
+                                <span class="material-icons-outlined">local_gas_station</span>
+                                <span>Automatic</span>
+                            </div>
+                            <div class="spec">
+                                <span class="material-icons-outlined">people</span>
+                                <span>2 Seats</span>
+                            </div>
+                        </div>
+                        <div class="fleet-card-footer">
+                            <div class="fleet-card-price">
+                                <span class="price-amount">฿800</span>
+                                <span class="price-period">/ day</span>
+                            </div>
+                            <button class="btn btn-card">Details →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Yamaha XMAX -->
+                <div class="fleet-card" data-animate>
+                    <div class="fleet-card-image">
+                        <img src="images/yamaha_xmax.png" alt="Yamaha XMAX 300">
+                    </div>
+                    <div class="fleet-card-body">
+                        <div class="fleet-card-header">
+                            <h3 class="fleet-card-title">Yamaha XMAX 300</h3>
+                            <span class="fleet-card-category">Sport</span>
+                        </div>
+                        <p class="fleet-card-desc">Sporty and agile with excellent handling. A perfect balance of power and fuel efficiency for daily island rides.</p>
+                        <div class="fleet-card-specs">
+                            <div class="spec">
+                                <span class="material-icons-outlined">speed</span>
+                                <span>292cc</span>
+                            </div>
+                            <div class="spec">
+                                <span class="material-icons-outlined">local_gas_station</span>
+                                <span>Automatic</span>
+                            </div>
+                            <div class="spec">
+                                <span class="material-icons-outlined">people</span>
+                                <span>2 Seats</span>
+                            </div>
+                        </div>
+                        <div class="fleet-card-footer">
+                            <div class="fleet-card-price">
+                                <span class="price-amount">฿750</span>
+                                <span class="price-period">/ day</span>
+                            </div>
+                            <button class="btn btn-card">Details →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Vespa Sprint -->
+                <div class="fleet-card" data-animate>
+                    <div class="fleet-card-image">
+                        <img src="images/vespa_sprint.png" alt="Vespa Sprint">
+                        <span class="fleet-card-badge badge-emerald">CLASSIC</span>
+                    </div>
+                    <div class="fleet-card-body">
+                        <div class="fleet-card-header">
+                            <h3 class="fleet-card-title">Vespa Sprint</h3>
+                            <span class="fleet-card-category">Classic</span>
+                        </div>
+                        <p class="fleet-card-desc">Iconic Italian design meets island lifestyle. The ultimate scooter for stylish cruising around Samui's beaches.</p>
+                        <div class="fleet-card-specs">
+                            <div class="spec">
+                                <span class="material-icons-outlined">speed</span>
+                                <span>155cc</span>
+                            </div>
+                            <div class="spec">
+                                <span class="material-icons-outlined">local_gas_station</span>
+                                <span>Automatic</span>
+                            </div>
+                            <div class="spec">
+                                <span class="material-icons-outlined">people</span>
+                                <span>2 Seats</span>
+                            </div>
+                        </div>
+                        <div class="fleet-card-footer">
+                            <div class="fleet-card-price">
+                                <span class="price-amount">฿600</span>
+                                <span class="price-period">/ day</span>
+                            </div>
+                            <button class="btn btn-card">Details →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Honda PCX -->
+                <div class="fleet-card" data-animate>
+                    <div class="fleet-card-image">
+                        <img src="images/honda_pcx.png" alt="Honda PCX 160">
+                    </div>
+                    <div class="fleet-card-body">
+                        <div class="fleet-card-header">
+                            <h3 class="fleet-card-title">Honda PCX 160</h3>
+                            <span class="fleet-card-category">Commuter</span>
+                        </div>
+                        <p class="fleet-card-desc">Reliable and fuel-efficient, perfect for everyday island commuting. Smooth ride quality with excellent storage.</p>
+                        <div class="fleet-card-specs">
+                            <div class="spec">
+                                <span class="material-icons-outlined">speed</span>
+                                <span>157cc</span>
+                            </div>
+                            <div class="spec">
+                                <span class="material-icons-outlined">local_gas_station</span>
+                                <span>Automatic</span>
+                            </div>
+                            <div class="spec">
+                                <span class="material-icons-outlined">people</span>
+                                <span>2 Seats</span>
+                            </div>
+                        </div>
+                        <div class="fleet-card-footer">
+                            <div class="fleet-card-price">
+                                <span class="price-amount">฿500</span>
+                                <span class="price-period">/ day</span>
+                            </div>
+                            <button class="btn btn-card">Details →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rental Requirements — Minimax style -->
+    <section class="requirements" id="requirements">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">RENTAL REQUIREMENTS</p>
+                <h2 class="section-title">WHAT YOU<br><span class="text-emerald">NEED.</span></h2>
+            </div>
+
+            <div class="requirements-grid">
+                <div class="requirement-card" data-animate>
+                    <div class="requirement-icon">
+                        <span class="material-icons-outlined">badge</span>
+                    </div>
+                    <h3 class="requirement-title">Original Passport or Deposit</h3>
+                    <p class="requirement-desc">We require your physical passport to be held securely during the rental period, or an equivalent cash deposit of ฿3,000 – ฿5,000.</p>
+                </div>
+
+                <div class="requirement-card" data-animate>
+                    <div class="requirement-icon">
+                        <span class="material-icons-outlined">card_membership</span>
+                    </div>
+                    <h3 class="requirement-title">Valid Driving License</h3>
+                    <p class="requirement-desc">A valid international driving permit or Thai driver's license with motorcycle endorsement is required by law.</p>
+                </div>
+
+                <div class="requirement-card" data-animate>
+                    <div class="requirement-icon">
+                        <span class="material-icons-outlined">description</span>
+                    </div>
+                    <h3 class="requirement-title">Signed Rental Agreement</h3>
+                    <p class="requirement-desc">Review and sign our transparent rental terms before riding away. Digital copies provided instantly via email.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section — Wise original style -->
+    <section class="location" id="location">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-eyebrow">OUR LOCATION</p>
+                <h2 class="section-title">FIND<br><span class="text-emerald">US.</span></h2>
+            </div>
+            <div class="location-content">
+                <div class="location-map">
+                    <div class="map-placeholder">
+                        <span class="material-icons-outlined map-icon">location_on</span>
+                        <p>123 Chaweng Beach Road</p>
+                        <p>Bophut, Koh Samui</p>
+                        <p>Surat Thani 84320</p>
+                    </div>
+                </div>
+                <div class="location-info">
+                    <div class="info-card">
+                        <span class="material-icons-outlined">schedule</span>
+                        <div>
+                            <h4>Opening Hours</h4>
+                            <p>Everyday: 9:00 AM – 7:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <span class="material-icons-outlined">call</span>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+66 123 456 789</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <span class="material-icons-outlined">email</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@samuiride.com</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <span class="material-icons-outlined">delivery_dining</span>
+                        <div>
+                            <h4>Free Delivery</h4>
+                            <p>Complimentary hotel delivery across Samui</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">READY TO<br><span class="text-emerald">RIDE?</span></h2>
+                <p class="cta-subtitle">Book your scooter today and start exploring Koh Samui with total freedom.</p>
+                <div class="cta-actions">
+                    <a href="tel:+66123456789" class="btn btn-primary btn-lg">Call Now</a>
+                    <a href="https://line.me" class="btn btn-secondary btn-lg">LINE Chat</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer — Wise style -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <span class="footer-logo">SAMUI RIDE</span>
+                    <p class="footer-tagline">Ride Without Borders.</p>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="footer-col">
+                        <h4>Service</h4>
+                        <a href="#fleet">Fleet</a>
+                        <a href="#">Insurance</a>
+                        <a href="#">Safety Guide</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Company</h4>
+                        <a href="#">Rental Terms</a>
+                        <a href="#">Privacy</a>
+                        <a href="#">Support</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">LINE</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 SAMUI RIDE. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
