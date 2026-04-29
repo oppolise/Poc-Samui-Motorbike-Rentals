@@ -6,23 +6,23 @@
 /* --- CSS Custom Properties (Wise Design Tokens) --- */
 :root {
     /* Colors */
-    --near-black: #0e0f0c;
-    --emerald-green: #139D76;
-    --dark-emerald: #043628;
-    --light-emerald: #EAF4F1;
-    --pale-emerald: #D1E8E0;
-    --warm-dark: #454745;
-    --gray: #868685;
-    --light-surface: #F0F4F2;
-    --positive-emerald: #0F8261;
+    --near-black: #1A2421;
+    --emerald-green: #2A9D8F;
+    --dark-emerald: #1D5C53;
+    --light-emerald: #E8F2F0;
+    --pale-emerald: #D5E8E3;
+    --warm-dark: #4A5D58;
+    --gray: #8A9995;
+    --light-surface: #F4F6F5;
+    --positive-emerald: #21867A;
     --danger-red: #d03238;
     --warning-yellow: #ffd11a;
-    --bg-white: #ffffff;
+    --bg-white: #FAF9F6;
     --pure-white: #ffffff;
 
     /* Typography */
-    --font-display: 'Inter', sans-serif;
-    --font-body: 'Inter', sans-serif;
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
 
     /* Spacing */
     --space-xs: 4px;
@@ -43,10 +43,10 @@
     --radius-pill: 9999px;
 
     /* Shadows (Wise ring-shadow philosophy) */
-    --shadow-ring: rgba(14,15,12,0.12) 0px 0px 0px 1px;
-    --shadow-subtle: 0 2px 16px rgba(14,15,12,0.06);
-    --shadow-card: 0 4px 24px rgba(14,15,12,0.08);
-    --shadow-elevated: 0 8px 40px rgba(14,15,12,0.12);
+    --shadow-ring: rgba(26,36,33,0.06) 0px 0px 0px 1px;
+    --shadow-subtle: 0 4px 20px rgba(26,36,33,0.04);
+    --shadow-card: 0 12px 32px rgba(26,36,33,0.04);
+    --shadow-elevated: 0 20px 48px rgba(26,36,33,0.08);
 }
 
 /* --- Reset & Base --- */
@@ -166,12 +166,12 @@ a {
     font-size: 18px;
     line-height: 1;
     padding: 14px 28px;
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-lg);
     border: none;
     cursor: pointer;
     transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
     font-feature-settings: "calt" 1;
-    letter-spacing: -0.108px;
+    letter-spacing: 0.5px;
 }
 
 .btn:hover {
@@ -221,9 +221,9 @@ a {
     left: 0;
     right: 0;
     z-index: 1000;
-    background: rgba(255, 255, 255, 0.92);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
+    background: rgba(250, 249, 246, 0.75);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
     border-bottom: 1px solid rgba(14,15,12,0.06);
     transition: box-shadow 0.3s ease;
 }
@@ -241,8 +241,8 @@ a {
 
 .nav-logo {
     font-size: 22px;
-    font-weight: 900;
-    letter-spacing: -0.5px;
+    font-weight: 600;
+    letter-spacing: 0;
     color: var(--near-black);
     line-height: 0.85;
 }
@@ -285,7 +285,7 @@ a {
     font-size: 14px;
     font-weight: 600;
     padding: 10px 20px;
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-lg);
     background: var(--emerald-green);
     color: var(--pure-white);
     transition: transform 0.2s ease;
@@ -308,7 +308,7 @@ a {
 .nav-toggle span {
     width: 24px;
     height: 2px;
-    background: var(--near-black);
+    background: #141C1A;
     transition: all 0.3s ease;
 }
 
@@ -360,7 +360,7 @@ a {
 .hero-title {
     font-family: var(--font-display);
     font-size: clamp(48px, 6vw, 96px);
-    font-weight: 900;
+    font-weight: 600;
     line-height: 0.85;
     color: var(--near-black);
     margin-bottom: var(--space-lg);
@@ -382,7 +382,7 @@ a {
     flex-wrap: wrap;
 }
 
-/* 3D Frame for Hero Image (Minimax-inspired) */
+/* Elegant Arch Display for Hero Image */
 .hero-image-wrapper {
     display: flex;
     justify-content: center;
@@ -391,50 +391,28 @@ a {
     opacity: 0;
 }
 
-.hero-3d-frame {
+.hero-elegant-display {
     position: relative;
-    perspective: 1200px;
-}
-
-.hero-3d-frame-inner {
-    position: relative;
-    background: var(--pure-white);
-    border-radius: var(--radius-lg);
-    padding: 24px;
-    box-shadow:
-        0 20px 60px rgba(14, 15, 12, 0.12),
-        0 0 0 1px rgba(14, 15, 12, 0.06),
-        inset 0 1px 0 rgba(255, 255, 255, 0.8);
-    transform: rotateY(-5deg) rotateX(2deg);
-    transition: transform 0.5s ease, box-shadow 0.5s ease;
-    overflow: hidden;
-}
-
-.hero-3d-frame-inner::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    border-radius: var(--radius-lg);
-    padding: 2px;
-    background: linear-gradient(135deg, rgba(19,157,118,0.4), rgba(19,157,118,0.05), rgba(19,157,118,0.3));
-    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-    -webkit-mask-composite: xor;
-    mask-composite: exclude;
-    pointer-events: none;
-}
-
-.hero-3d-frame-inner:hover {
-    transform: rotateY(0deg) rotateX(0deg);
-    box-shadow:
-        0 30px 80px rgba(14, 15, 12, 0.16),
-        0 0 0 1px rgba(19, 157, 118, 0.3),
-        inset 0 1px 0 rgba(255, 255, 255, 0.9);
-}
-
-.hero-bike-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     width: 100%;
-    max-width: 480px;
-    animation: float 6s ease-in-out infinite;
+    padding: 40px;
+}
+
+.hero-photo {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-elevated);
+    object-fit: cover;
+    aspect-ratio: 4/5;
+    transition: transform 0.5s ease;
+}
+
+.hero-photo:hover {
+    transform: translateY(-10px);
 }
 
 /* =============================================
@@ -462,7 +440,7 @@ a {
 .section-title {
     font-family: var(--font-display);
     font-size: clamp(40px, 5vw, 64px);
-    font-weight: 900;
+    font-weight: 600;
     line-height: 0.85;
     color: var(--near-black);
     margin-bottom: var(--space-lg);
@@ -501,7 +479,7 @@ a {
 
 .fleet-card-image {
     position: relative;
-    background: linear-gradient(145deg, #EAF4F1, #F4F7F6);
+    background: linear-gradient(145deg, #E8F2F0, #FAF9F6);
     padding: var(--space-xl);
     display: flex;
     justify-content: center;
@@ -514,6 +492,7 @@ a {
     max-height: 200px;
     object-fit: contain;
     transition: transform 0.4s ease;
+    mix-blend-mode: multiply; /* Removes white background seamlessly */
 }
 
 .fleet-card:hover .fleet-card-image img {
@@ -524,13 +503,13 @@ a {
     position: absolute;
     top: var(--space-md);
     left: var(--space-md);
-    background: var(--near-black);
+    background: #141C1A;
     color: var(--pure-white);
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1.5px;
     padding: 6px 14px;
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-lg);
     text-transform: uppercase;
 }
 
@@ -554,7 +533,7 @@ a {
     font-size: 22px;
     font-weight: 600;
     line-height: 1.25;
-    letter-spacing: -0.396px;
+    letter-spacing: 0;
     color: var(--near-black);
 }
 
@@ -564,7 +543,7 @@ a {
     color: var(--positive-emerald);
     background: var(--light-emerald);
     padding: 4px 12px;
-    border-radius: var(--radius-pill);
+    border-radius: var(--radius-lg);
     letter-spacing: 0.5px;
     text-transform: uppercase;
     white-space: nowrap;
@@ -614,7 +593,7 @@ a {
 
 .price-amount {
     font-size: 28px;
-    font-weight: 900;
+    font-weight: 600;
     color: var(--near-black);
     line-height: 1;
 }
@@ -630,7 +609,7 @@ a {
    ============================================= */
 .requirements {
     padding: var(--space-5xl) 0;
-    background: var(--near-black);
+    background: #141C1A;
     color: var(--pure-white);
     position: relative;
     overflow: hidden;
@@ -699,7 +678,7 @@ a {
     line-height: 1.25;
     color: var(--pure-white);
     margin-bottom: var(--space-sm);
-    letter-spacing: -0.396px;
+    letter-spacing: 0;
 }
 
 .requirement-desc {
@@ -807,7 +786,7 @@ a {
 .cta-title {
     font-family: var(--font-display);
     font-size: clamp(48px, 5vw, 80px);
-    font-weight: 900;
+    font-weight: 600;
     line-height: 0.85;
     color: var(--near-black);
     margin-bottom: var(--space-lg);
@@ -833,7 +812,7 @@ a {
    FOOTER (Wise Style)
    ============================================= */
 .footer {
-    background: var(--near-black);
+    background: #141C1A;
     color: var(--pure-white);
     padding: var(--space-3xl) 0 var(--space-xl);
 }
@@ -849,7 +828,7 @@ a {
 
 .footer-logo {
     font-size: 24px;
-    font-weight: 900;
+    font-weight: 600;
     line-height: 0.85;
     display: block;
     margin-bottom: var(--space-sm);
@@ -953,8 +932,8 @@ a {
         top: 72px;
         left: 0;
         right: 0;
-        background: rgba(255, 255, 255, 0.98);
-        backdrop-filter: blur(20px);
+        background: rgba(250, 249, 246, 0.95);
+        backdrop-filter: blur(24px);
         flex-direction: column;
         padding: var(--space-lg);
         gap: var(--space-lg);
